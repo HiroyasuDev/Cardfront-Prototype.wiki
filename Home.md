@@ -64,5 +64,3 @@ This project is licensed under the [MIT License](#), so feel free to modify and 
 For any questions or feedback, feel free to reach out via GitHub Issues or contact the developer directly through GitHub.
 
 ---
-
-This content gives visitors a comprehensive overview of your **PICO-8 Card Game Prototype**, highlighting gameplay, project goals, and how they can get involved. Let me know if you'd like any adjustments!
