@@ -1,4 +1,3 @@
-Here’s a draft for the home page content of your **PICO-8 Card Game Prototype** GitHub Wiki, showcasing your project and its development:
 
 ---
 
